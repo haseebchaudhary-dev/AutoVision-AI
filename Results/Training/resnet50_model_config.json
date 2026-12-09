@@ -1,0 +1,115 @@
+{
+  "project_name": "Night-time Vehicle Make and Model Detection",
+  "model_name": "ResNet50",
+  "num_classes": 19,
+  "class_names": [
+    "Daiatsu_Core",
+    "Daiatsu_Mira",
+    "Honda_City_aspire",
+    "Honda_civic_2007",
+    "Honda_civic_2018",
+    "Suzuki_alto_2007",
+    "Suzuki_alto_2019",
+    "Suzuki_cultus_2018",
+    "Suzuki_cultus_2019",
+    "Suzuki_highroof",
+    "Suzuki_Mehran",
+    "Suzuki_swift",
+    "Suzuki_wagonR_2015",
+    "Toyota_Aqua",
+    "Toyota_corolla_2007",
+    "Toyota_corolla_2011",
+    "Toyota_corolla_2016",
+    "Toyota_Hiace_2012",
+    "Toyota_Passo"
+  ],
+  "class_to_idx": {
+    "Daiatsu_Core": 0,
+    "Daiatsu_Mira": 1,
+    "Honda_City_aspire": 2,
+    "Honda_civic_2007": 3,
+    "Honda_civic_2018": 4,
+    "Suzuki_alto_2007": 5,
+    "Suzuki_alto_2019": 6,
+    "Suzuki_cultus_2018": 7,
+    "Suzuki_cultus_2019": 8,
+    "Suzuki_highroof": 9,
+    "Suzuki_Mehran": 10,
+    "Suzuki_swift": 11,
+    "Suzuki_wagonR_2015": 12,
+    "Toyota_Aqua": 13,
+    "Toyota_corolla_2007": 14,
+    "Toyota_corolla_2011": 15,
+    "Toyota_corolla_2016": 16,
+    "Toyota_Hiace_2012": 17,
+    "Toyota_Passo": 18
+  },
+  "input_size_height_width": [
+    256,
+    256
+  ],
+  "input_color_mode": "RGB",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "pretrained_source": "torchvision ResNet50_Weights.DEFAULT",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.05,
+  "batch_size": 16,
+  "mixed_precision": true,
+  "random_seed": 42,
+  "training_stages": [
+    {
+      "name": "head_only",
+      "epochs": 5,
+      "patience": 3,
+      "backbone_lr": 0.0,
+      "head_lr": 0.001,
+      "min_lr": 1e-06
+    },
+    {
+      "name": "layer4_and_head",
+      "epochs": 8,
+      "patience": 3,
+      "backbone_lr": 0.0001,
+      "head_lr": 0.0005,
+      "min_lr": 1e-07
+    },
+    {
+      "name": "full_finetune",
+      "epochs": 12,
+      "patience": 4,
+      "backbone_lr": 1e-05,
+      "head_lr": 0.0001,
+      "min_lr": 1e-08
+    }
+  ],
+  "selection_metric": "validation_macro_f1; validation_accuracy_tiebreaker",
+  "best_checkpoint": "/content/mydrive/MyDrive/Vehicle_Make_Model_Project/models/resnet50_best.pth",
+  "best_stage": "full_finetune",
+  "best_epoch_in_stage": 9,
+  "best_validation_metrics_during_training": {
+    "loss": 0.46566587382892394,
+    "accuracy": 0.9792452830188679,
+    "macro_f1": 0.9767243693726734,
+    "image_count": 530
+  },
+  "final_saved_model_validation_metrics": {
+    "loss": 0.46566587382892394,
+    "accuracy": 0.9792452830188679,
+    "macro_f1": 0.9767243693726734,
+    "image_count": 530
+  },
+  "test_split_used_for_model_selection": false,
+  "created_at_utc": "2026-12-08T17:50:28.873425+00:00"
+}

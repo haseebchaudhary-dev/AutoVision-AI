@@ -1,0 +1,18 @@
+{
+  "test_image_count": 544,
+  "class_count": 19,
+  "accuracy": 0.9742647058823529,
+  "top5_accuracy": 0.9944852941176471,
+  "balanced_accuracy": 0.9722152879414381,
+  "macro_precision": 0.9743062416071652,
+  "macro_recall": 0.9722152879414381,
+  "macro_f1": 0.9722559361340667,
+  "micro_precision": 0.9742647058823529,
+  "micro_recall": 0.9742647058823529,
+  "micro_f1": 0.9742647058823529,
+  "weighted_precision": 0.9763411555613591,
+  "weighted_recall": 0.9742647058823529,
+  "weighted_f1": 0.9744225639068301,
+  "classes_without_test_samples": [],
+  "evaluation_created_at_utc": "2026-12-08T18:17:51.573138+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "expected_calibration_error": 0.086885643985999,
+  "multiclass_brier_score": 0.04912976548075676,
+  "mean_confidence": 0.888746134854634,
+  "median_confidence": 0.9308556616306305
+}

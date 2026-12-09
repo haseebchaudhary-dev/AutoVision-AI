@@ -1,0 +1,169 @@
+{
+  "project_name": "Night-time Vehicle Make and Model Detection",
+  "created_at_utc": "2026-12-08T15:26:08.083769+00:00",
+  "dataset_dir": "/content/mydrive/MyDrive/Final DS",
+  "project_dir": "/content/mydrive/MyDrive/Vehicle_Make_Model_Project",
+  "expected_num_classes": 19,
+  "found_num_classes": 19,
+  "missing_classes": [],
+  "ambiguous_classes": [],
+  "extra_root_folders": [],
+  "total_image_files": 3510,
+  "valid_images": 3510,
+  "invalid_images": 0,
+  "verification_status": "PASS",
+  "class_summary": [
+    {
+      "class_name": "Daiatsu_Core",
+      "label": 0,
+      "folder_found": true,
+      "total_image_files": 174,
+      "valid_images": 174,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Daiatsu_Mira",
+      "label": 1,
+      "folder_found": true,
+      "total_image_files": 160,
+      "valid_images": 160,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Honda_City_aspire",
+      "label": 2,
+      "folder_found": true,
+      "total_image_files": 191,
+      "valid_images": 191,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Honda_civic_2007",
+      "label": 3,
+      "folder_found": true,
+      "total_image_files": 152,
+      "valid_images": 152,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Honda_civic_2018",
+      "label": 4,
+      "folder_found": true,
+      "total_image_files": 162,
+      "valid_images": 162,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Suzuki_alto_2007",
+      "label": 5,
+      "folder_found": true,
+      "total_image_files": 192,
+      "valid_images": 192,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Suzuki_alto_2019",
+      "label": 6,
+      "folder_found": true,
+      "total_image_files": 126,
+      "valid_images": 126,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Suzuki_cultus_2018",
+      "label": 7,
+      "folder_found": true,
+      "total_image_files": 323,
+      "valid_images": 323,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Suzuki_cultus_2019",
+      "label": 8,
+      "folder_found": true,
+      "total_image_files": 168,
+      "valid_images": 168,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Suzuki_highroof",
+      "label": 9,
+      "folder_found": true,
+      "total_image_files": 138,
+      "valid_images": 138,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Suzuki_Mehran",
+      "label": 10,
+      "folder_found": true,
+      "total_image_files": 255,
+      "valid_images": 255,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Suzuki_swift",
+      "label": 11,
+      "folder_found": true,
+      "total_image_files": 178,
+      "valid_images": 178,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Suzuki_wagonR_2015",
+      "label": 12,
+      "folder_found": true,
+      "total_image_files": 172,
+      "valid_images": 172,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Toyota_Aqua",
+      "label": 13,
+      "folder_found": true,
+      "total_image_files": 156,
+      "valid_images": 156,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Toyota_corolla_2007",
+      "label": 14,
+      "folder_found": true,
+      "total_image_files": 162,
+      "valid_images": 162,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Toyota_corolla_2011",
+      "label": 15,
+      "folder_found": true,
+      "total_image_files": 187,
+      "valid_images": 187,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Toyota_corolla_2016",
+      "label": 16,
+      "folder_found": true,
+      "total_image_files": 330,
+      "valid_images": 330,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Toyota_Hiace_2012",
+      "label": 17,
+      "folder_found": true,
+      "total_image_files": 149,
+      "valid_images": 149,
+      "invalid_images": 0
+    },
+    {
+      "class_name": "Toyota_Passo",
+      "label": 18,
+      "folder_found": true,
+      "total_image_files": 135,
+      "valid_images": 135,
+      "invalid_images": 0
+    }
+  ]
+}
