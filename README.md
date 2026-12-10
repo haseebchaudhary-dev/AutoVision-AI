@@ -1,4 +1,4 @@
-# AutoVision AI
+# AutoVision AI (Vehicle Make & Model Recognition and Detection)
 
 **AutoVision AI** is an end-to-end computer vision application that detects vehicles in images, videos, and live camera streams, then recognizes each vehicle's make and model across 19 custom classes. Its two-stage deep-learning pipeline combines **Ultralytics YOLO26n** for vehicle localization with a fine-tuned **ResNet50 classifier built using PyTorch and torchvision** for fine-grained make-and-model recognition.
 
